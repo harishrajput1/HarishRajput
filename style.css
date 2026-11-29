@@ -1651,53 +1651,54 @@ nav a.active {
     }
 }
 
-/* Background behind profile picture */
+
+/* Landscape background behind profile */
 .hero-image {
     position: relative;
     display: flex;
     justify-content: center;
     align-items: center;
     isolation: isolate;
+    width: 100%;
 }
 
-/* Uploaded background image */
+/* Wide landscape image */
 .hero-image::before {
     content: "";
     position: absolute;
-    width: 380px;
+    width: 100%;
+    max-width: 650px;
     height: 380px;
-    background-image: url("background.jpg");
+
+    background-image: url("26216.jpg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
-    border-radius: 50%;
+
+    border-radius: 20px;
     opacity: 0.85;
-    filter: blur(1px);
     z-index: -1;
 }
 
-/* Your profile photo */
+/* Profile picture */
 .hero-image img {
-    position: relative;
-    z-index: 1;
-    width: 300px;
-    height: 300px;
+    width: 280px;
+    height: 280px;
     object-fit: cover;
     border-radius: 50%;
     border: 5px solid #38bdf8;
     box-shadow: 0 0 30px rgba(56, 189, 248, 0.5);
 }
 
-/* Mobile responsive */
+/* Mobile */
 @media (max-width: 768px) {
     .hero-image::before {
-        width: 340px;
-        height: 340px;
+        width: 95%;
+        height: 280px;
     }
 
     .hero-image img {
-        width: 260px;
-        height: 260px;
+        width: 220px;
+        height: 220px;
     }
 }
-
