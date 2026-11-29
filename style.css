@@ -1651,7 +1651,7 @@ nav a.active {
     }
 }
 
-/* Background image behind profile picture */
+/* Background behind profile picture */
 .hero-image {
     position: relative;
     display: flex;
@@ -1660,7 +1660,7 @@ nav a.active {
     isolation: isolate;
 }
 
-/* Background image layer */
+/* Uploaded background image */
 .hero-image::before {
     content: "";
     position: absolute;
@@ -1671,12 +1671,12 @@ nav a.active {
     background-position: center;
     background-repeat: no-repeat;
     border-radius: 50%;
-    opacity: 0.65;
-    filter: blur(2px);
+    opacity: 0.85;
+    filter: blur(1px);
     z-index: -1;
 }
 
-/* Profile picture */
+/* Your profile photo */
 .hero-image img {
     position: relative;
     z-index: 1;
@@ -1700,3 +1700,4 @@ nav a.active {
         height: 260px;
     }
 }
+
